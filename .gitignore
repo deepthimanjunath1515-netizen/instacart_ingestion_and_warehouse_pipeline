@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Virtual environment
+airflow_env/
+
+# Airflow local files
+airflow/.env
+airflow/logs/
+
+# Docker
+docker-compose.override.yml
+.env
+
+# Logs and runtime files
+logs/
+*.log
+
+# Generated data
+data/
+source/
+airflow/source/
+landing_layer/
+silver/
+gold/
+bronze/
+
+# Cache and build files
+*.egg-info/
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python tooling
+.pytest_cache/
+coverage/
+
+# Data
+data/
+source/
